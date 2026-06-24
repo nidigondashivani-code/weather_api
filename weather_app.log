@@ -1,0 +1,7 @@
+2026-06-24 15:31:17,616 - ERROR - Database connection failed: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (10061)
+2026-06-24 15:40:25,246 - INFO - Database connected successfully
+2026-06-24 15:40:40,804 - INFO - Validation PASSED for Hyderabad
+2026-06-24 15:42:56,252 - INFO - Validation PASSED for Hyderabad
+2026-06-24 15:57:20,522 - INFO - Database connected successfully
+2026-06-24 16:44:47,473 - INFO - Database connected successfully
+2026-06-24 16:44:54,961 - INFO - Validation PASSED for Hyderabad
